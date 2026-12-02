@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Kick Chat Overlay" width="100%"></p>
+<p align="center"><img src="/banner.png" alt="Kick Chat Overlay" width="100%"></p>
 
 Tu chat de Kick encima del juego, en OBS y con un marco animado para la cámara. Windows 10 y 11.
 
